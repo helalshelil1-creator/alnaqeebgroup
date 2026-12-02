@@ -282,7 +282,7 @@ export default function HeroSlider() {
       </button>
 
       {/* Dots / progress */}
-      <div className="absolute top-[calc(var(--hh)+var(--ih)-22px)] start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
+      <div className="absolute top-[calc(var(--hh)+var(--ih)-36px)] start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
         {SLIDES.map((_, idx) => (
           <button
             key={idx}
@@ -292,7 +292,7 @@ export default function HeroSlider() {
             }}
             aria-label={`Slide ${idx + 1}`}
             className={`h-2.5 rounded-full transition-all duration-300 ${
-              idx === i ? 'w-8 bg-gold' : 'w-2.5 bg-white/40 hover:bg-white/70 max-lg:bg-[#0b2545]/35'
+              idx === i ? 'w-8 bg-gold' : 'w-2.5 bg-white/40 hover:bg-white/70 max-lg:bg-white/70'
             }`}
           />
         ))}
