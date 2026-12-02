@@ -57,8 +57,8 @@ export const company = {
     extraRole: { en: 'Air Force Engineer Officer', ar: 'ضابط مهندس بالقوات الجوية' },
   },
   logo: '/img/logo.webp',
-  // Illustrative placeholder stats — replace with verified figures before publishing.
-  statsVerified: false,
+  // Figures confirmed by the owner (Eng. Helal Shelil), Dec 2 2026.
+  statsVerified: true,
   stats: [
     { icon: 'Building', value: '50+', label: { en: 'Projects Delivered', ar: 'مشروع منفذ' } },
     { icon: 'Users', value: '80+', label: { en: 'Clients Served', ar: 'عميل' } },
