@@ -156,7 +156,23 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 text-sm text-white/60 sm:flex-row">
+        {/* Helal Shelil links */}
+        <div className="mt-12 flex flex-col items-center gap-3 border-t border-white/10 pt-7 text-center">
+          <h3 className="text-sm font-bold text-gold">روابط هلال شليل</h3>
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+            {[
+              { href: 'https://hiilal.vercel.app', label: 'هلال شليل | Hiilal' },
+              { href: siteOrigin, label: 'النقيب جروب | Al Naqeeb Group' },
+              { href: 'https://nafezly.com/u/helalshelil', label: 'هلال شليل | Nafezly' },
+            ].map((l) => (
+              <li key={l.href}>
+                <a href={l.href} rel="me" target="_blank" className="text-white/80 transition-colors hover:text-gold">{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 text-sm text-white/60 sm:flex-row">
           <p>© {year} {company.name} — {company.nameAr}. {t('footer.rights')}</p>
           <div className="flex items-center gap-5">
             <p className="text-white/40">{t('footer.built')}</p>
