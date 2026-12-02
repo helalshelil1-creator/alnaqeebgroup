@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 
 const BASE = 'AL NAQEEB GROUP'
 const BASE_AR = 'النقيب جروب للمقاولات الهندسية'
-const SITE_NAME = 'AL NAQEEB GROUP | النقيب جروب للمقاولات الهندسية'
+const SITE_NAME = 'AL NAQEEB GROUP | النقيب جروب'
 const DEFAULT_IMAGE = '/img/favicon.png'
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
