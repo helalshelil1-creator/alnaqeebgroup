@@ -14,6 +14,7 @@ const Quality = lazy(() => import('./pages/Quality'))
 const Careers = lazy(() => import('./pages/Careers'))
 const Contact = lazy(() => import('./pages/Contact'))
 const RequestQuote = lazy(() => import('./pages/RequestQuote'))
+const Planner = lazy(() => import('./pages/Planner'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 export default function App() {
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="quality" element={<Quality />} />
         <Route path="careers" element={<Careers />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="planner" element={<Planner />} />
         <Route path="quote" element={<RequestQuote />} />
         <Route path="*" element={<NotFound />} />
       </Route>

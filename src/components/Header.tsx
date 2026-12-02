@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronDown, Menu, X, Globe, ArrowRight } from 'lucide-react'
+import { ChevronDown, Menu, X, Globe, ArrowRight, Search } from 'lucide-react'
+import { OPEN_SEARCH_EVENT } from './SearchPalette'
 import { company } from '../data/site'
 import { services } from '../data/services'
 import { pickLoc } from '../lib/useLoc'
@@ -11,6 +12,8 @@ const NAV = [
   { to: '/', key: 'home' },
   { to: '/about', key: 'about' },
   { to: '/services', key: 'services' },
+  { to: '/projects', key: 'projects' },
+  { to: '/planner', key: 'planner' },
   { to: '/careers', key: 'careers' },
   { to: '/contact', key: 'contact' },
 ]
@@ -139,6 +142,14 @@ export default function Header() {
 
           {/* Right actions */}
           <div className="flex items-center gap-2 sm:gap-3">
+            <button
+              onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}
+              className={`grid h-10 w-10 place-items-center rounded-full border transition-colors ${over ? 'border-white/70 text-white hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-surface'}`}
+              aria-label={lang === 'ar' ? 'بحث' : 'Search'}
+              data-testid="open-search"
+            >
+              <Search size={17} />
+            </button>
             <button
               onClick={toggleLang}
               className={`hidden items-center gap-1.5 rounded-full border px-3 py-2 text-sm font-semibold transition-colors sm:inline-flex ${over ? 'border-white/70 text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.5)] hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-surface'}`}

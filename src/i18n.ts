@@ -6,7 +6,7 @@ import ar from './locales/ar'
 export const STORAGE_KEY = 'alnaqeeb.lang'
 
 const getInitial = (): 'en' | 'ar' => {
-  // Explicit ?lng=ar|en in the URL wins (the hreflang links point to it), then saved choice, then device language.
+  // Explicit ?lng=ar|en in the URL wins (the hreflang links point to it), then the visitor's saved choice, then English.
   try {
     const q = new URLSearchParams(window.location.search).get('lng')
     if (q === 'en' || q === 'ar') return q
@@ -15,8 +15,8 @@ const getInitial = (): 'en' | 'ar' => {
     const saved = localStorage.getItem(STORAGE_KEY)
     if (saved === 'en' || saved === 'ar') return saved
   } catch { /* ignore */ }
-  const nav = typeof navigator !== 'undefined' ? navigator.language : 'en'
-  return nav.toLowerCase().startsWith('ar') ? 'ar' : 'en'
+  // English is the default on first entry, whatever the device language is.
+  return 'en'
 }
 
 export function applyDocumentLang(lng: string) {

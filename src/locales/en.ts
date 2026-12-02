@@ -16,6 +16,7 @@ export default {
     careers: 'Careers',
     contact: 'Contact Us',
     quote: 'Request a Quote',
+    planner: 'Smart Planner',
   },
   common: {
     learnMore: 'Learn More',

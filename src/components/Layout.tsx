@@ -8,6 +8,7 @@ import Preloader from './Preloader'
 import InstallPrompt from './InstallPrompt'
 import ScrollProgress from './ScrollProgress'
 import MobileCta from './MobileCta'
+import SearchPalette from './SearchPalette'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -35,6 +36,7 @@ export default function Layout() {
       <FloatingActions />
       <InstallPrompt />
       <MobileCta />
+      <SearchPalette />
     </div>
   )
 }

@@ -16,6 +16,7 @@ export default {
     careers: 'الوظائف',
     contact: 'اتصل بنا',
     quote: 'طلب عرض سعر',
+    planner: 'المخطط الذكي',
   },
   common: {
     learnMore: 'اعرف المزيد',

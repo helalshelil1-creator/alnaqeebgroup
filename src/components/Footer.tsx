@@ -15,6 +15,7 @@ export default function Footer() {
 
   const quickLinks = [
     { to: '/about', label: t('nav.about') },
+    { to: '/planner', label: t('nav.planner') },
     { to: '/projects', label: t('nav.projects') },
     { to: '/industries', label: t('nav.industries') },
     { to: '/mmt', label: t('nav.mmt') },

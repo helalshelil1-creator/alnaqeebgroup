@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Upload, Send, ClipboardList, Layers, ShieldCheck } from 'lucide-react'
 import PageHero from '../components/PageHero'
@@ -44,6 +44,17 @@ export default function RequestQuote() {
       }
     },
   )
+
+  useEffect(() => {
+    try {
+      const raw = sessionStorage.getItem('alnaqeeb.brief')
+      if (!raw) return
+      sessionStorage.removeItem('alnaqeeb.brief')
+      const b = JSON.parse(raw) as Record<string, string>
+      for (const k of ['service', 'moreServices', 'projectType', 'location', 'description']) if (b[k]) form.setField(k, b[k])
+    } catch { /* ignore */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   const steps = [
     { icon: ClipboardList, en: 'Tell us your requirements', ar: 'أخبرنا بمتطلباتك' },

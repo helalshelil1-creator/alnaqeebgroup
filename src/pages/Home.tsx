@@ -104,6 +104,18 @@ export default function Home() {
 
       <AboutSection />
 
+      {/* Smart planner teaser */}
+      <section className="bg-navy py-14">
+        <div className="container-x flex flex-col items-center justify-between gap-6 text-center lg:flex-row lg:text-start">
+          <div className="max-w-2xl">
+            <p className="eyebrow justify-center text-gold lg:justify-start"><span className="h-px w-8 bg-gold" />{lang === 'ar' ? 'أداة ذكية' : 'Smart tool'}</p>
+            <h2 className="mt-3 text-2xl font-extrabold text-white sm:text-3xl">{lang === 'ar' ? 'جهّز ملخص مشروعك في 4 خطوات' : 'Plan your project in 4 steps'}</h2>
+            <p className="mt-3 text-white/75">{lang === 'ar' ? 'اختر نوع المبنى والخدمات، واحصل على مسار تنفيذ مقترح وقائمة مستندات، ثم أرسله كطلب عرض سعر أو على واتساب.' : 'Choose your building type and services, get a suggested delivery path and document checklist, then send it as a quote request or on WhatsApp.'}</p>
+          </div>
+          <Link to="/planner" className="btn-gold shrink-0 px-8 py-4 text-base">{lang === 'ar' ? 'ابدأ المخطط الذكي' : 'Start the Smart Planner'}<ArrowRight size={18} className="rtl:rotate-180" /></Link>
+        </div>
+      </section>
+
       {/* Delivery process */}
       <section className="bg-surface py-20 lg:py-24">
         <div className="container-x">
