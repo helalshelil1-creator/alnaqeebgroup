@@ -124,7 +124,7 @@ export default {
     contactHeading: 'Get In Touch',
     rights: 'All rights reserved.',
     built: 'Engineering Excellence & Contracting',
-    mapNote: 'Interactive map coming soon.',
+    mapNote: '6th of October City, Egypt.',
     placeholderNote: 'Contact details shown are placeholders pending verified company information.',
   },
   page: {
