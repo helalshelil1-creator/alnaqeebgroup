@@ -402,3 +402,14 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
     mask-composite: intersect;
   }
 }
+
+/* Phones: very light silver, transparent frosted-glass look instead of solid navy */
+@media (max-width: 1023px) {
+  .hero-sky {
+    background: radial-gradient(110% 50% at 50% 38%, rgba(240,252,255,0.65), transparent 72%), linear-gradient(180deg, #b3d2dc 0%, #d7eaef 38%, #bcd8e0 70%, #9dc0cc 100%);
+  }
+  .hero-sky .bg-grid-dark { opacity: 0.05; }
+  .hero-sky .btn-outline { color: #0b2545; border-color: rgba(11,37,69,0.55); background: rgba(255,255,255,0.35); }
+  .hero-sky .hero-h1 { color: #0b2545; text-shadow: 0 1px 0 rgba(255,255,255,0.6); }
+  .hero-sky .hero-h1 .text-gradient-gold { background: linear-gradient(120deg, #8a5a00 0%, #b07a06 50%, #8a5a00 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+}

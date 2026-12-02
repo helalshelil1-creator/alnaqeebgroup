@@ -124,7 +124,7 @@ export default function HeroSlider() {
   const headings: Heading[] = Array.isArray(hs) && hs.length ? (hs as Heading[]) : [{ title1: t('hero.title1'), title2: t('hero.title2') }]
 
   return (
-    <section className="relative overflow-hidden bg-navy hero-fill">
+    <section className="relative overflow-hidden bg-navy hero-fill hero-sky">
       {/* Background image with slow Ken-Burns drift */}
       <AnimatePresence initial={false}>
         <motion.div
@@ -161,22 +161,25 @@ export default function HeroSlider() {
 
       {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
-      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy" aria-hidden="true" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-navy/75 to-transparent lg:hidden" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-[#0b2545]/45 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
       <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.72)_0%,rgba(4,31,59,0.38)_28%,rgba(4,31,59,0.5)_62%,rgba(4,31,59,0.88)_100%)] lg:block" aria-hidden="true" />
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
-      <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
+      <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-5 lg:hidden" aria-hidden="true">
         <span className="logo-pulse relative block h-[calc(var(--lh)-14px)] w-[calc((var(--lh)-14px)*1.5)]" style={{ ['--logo' as string]: `url(/img/logo-hero.webp)` }}>
           <img src="/img/logo-hero.webp" alt="" width={612} height={407} className="h-full w-full object-contain" />
           <span className="logo-shine absolute inset-0" />
         </span>
       </div>
 
+      {/* Phones: frosted-glass panel behind the text */}
+      <div className="pointer-events-none absolute inset-x-3 bottom-[88px] top-[calc(var(--hh)+var(--ih)+2px)] z-[1] overflow-hidden rounded-3xl border border-white/80 bg-gradient-to-b from-white/40 to-white/12 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_32px_rgba(60,80,110,0.18)] backdrop-blur-xl lg:hidden" aria-hidden="true" />
+
       {/* Content */}
-      <div className="container-x hero-fill relative flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">
+      <div className="container-x hero-fill relative z-[2] flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
@@ -289,7 +292,7 @@ export default function HeroSlider() {
             }}
             aria-label={`Slide ${idx + 1}`}
             className={`h-2.5 rounded-full transition-all duration-300 ${
-              idx === i ? 'w-8 bg-gold' : 'w-2.5 bg-white/40 hover:bg-white/70'
+              idx === i ? 'w-8 bg-gold' : 'w-2.5 bg-white/40 hover:bg-white/70 max-lg:bg-[#0b2545]/35'
             }`}
           />
         ))}
