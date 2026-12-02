@@ -129,7 +129,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full hero-melt"
+          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-3xl max-lg:border max-lg:border-white/80 max-lg:shadow-[0_8px_32px_rgba(60,80,110,0.18)]"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}

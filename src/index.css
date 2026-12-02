@@ -393,17 +393,6 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 @keyframes logoShine { 0%, 30% { background-position: 100% 0; } 70%, 100% { background-position: 0% 0; } }
 @media (prefers-reduced-motion: reduce) { .logo-pulse, .logo-shine { animation: none; } }
 
-/* Phones: photo melts into the hero background on all four edges */
-@media (max-width: 1023px) {
-  .hero-melt {
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 70%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 70%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
-    -webkit-mask-composite: source-in;
-    mask-composite: intersect;
-  }
-}
-
-/* Phones: very light silver, transparent frosted-glass look instead of solid navy */
 @media (max-width: 1023px) {
   .hero-sky {
     background: radial-gradient(110% 50% at 50% 38%, rgba(240,252,255,0.65), transparent 72%), linear-gradient(180deg, #b3d2dc 0%, #d7eaef 38%, #bcd8e0 70%, #9dc0cc 100%);
