@@ -176,7 +176,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Phones: frosted-glass panel behind the text */}
-      <div className="pointer-events-none absolute inset-x-3 bottom-[88px] top-[calc(var(--hh)+var(--ih)+2px)] z-[1] overflow-hidden rounded-3xl border border-white/80 bg-gradient-to-b from-white/40 to-white/12 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_32px_rgba(60,80,110,0.18)] backdrop-blur-xl lg:hidden" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-x-6 bottom-[88px] top-[calc(var(--hh)+var(--ih)+2px)] z-[1] overflow-hidden rounded-3xl border border-white/80 bg-gradient-to-b from-white/40 to-white/12 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_32px_rgba(60,80,110,0.18)] backdrop-blur-xl lg:hidden" aria-hidden="true" />
 
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">

@@ -83,6 +83,25 @@ export default function ServiceDetail() {
         </div>
       </section>
 
+      {/* Gallery: three photographs for this discipline */}
+      <section className="bg-white pb-16 sm:pb-20">
+        <div className="container-x">
+          <ul className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0">
+            {[1, 2, 3].map((n) => (
+              <li key={n} className="w-[82%] shrink-0 snap-center sm:w-auto">
+                <img
+                  src={`/img/svc-${service.slug}-${n}.webp`}
+                  alt={`${service.title[lang]} ${n}`}
+                  loading="lazy"
+                  onError={(e) => { (e.currentTarget.closest('li') as HTMLElement | null)?.style.setProperty('display', 'none') }}
+                  className="aspect-[4/3] w-full rounded-2xl object-cover shadow-card"
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Related projects */}
       {relatedProjects.length > 0 && (
         <section className="bg-surface py-20">
