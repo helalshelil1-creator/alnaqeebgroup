@@ -129,7 +129,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full [mask-image:linear-gradient(to_bottom,#000_86%,transparent)] [-webkit-mask-image:linear-gradient(to_bottom,#000_86%,transparent)] lg:[mask-image:none] lg:[-webkit-mask-image:none]"
+          className="absolute inset-0"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -139,7 +139,7 @@ export default function HeroSlider() {
             src={SLIDES[i].image}
             alt=""
             aria-hidden="true"
-            className="absolute inset-0 block h-full w-full scale-110 object-cover opacity-50 blur-2xl lg:hidden"
+            className="absolute inset-0 block h-full w-full scale-110 hidden"
           />
           <motion.img
             src={SLIDES[i].image}
@@ -151,7 +151,7 @@ export default function HeroSlider() {
             loading="eager"
             decoding="async"
             fetchPriority={i === 0 ? 'high' : 'auto'}
-            className="relative h-full w-full object-contain lg:object-cover"
+            className="relative h-full w-full object-cover"
             initial={{ scale: 1.14 }}
             animate={{ scale: 1 }}
             transition={{ duration: 5, ease: [0.22, 1, 0.36, 1] }}
@@ -161,14 +161,13 @@ export default function HeroSlider() {
 
       {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
-      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy" aria-hidden="true" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-navy/75 to-transparent lg:hidden" aria-hidden="true" />
+            <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-navy/75 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
-      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.72)_0%,rgba(4,31,59,0.38)_28%,rgba(4,31,59,0.5)_62%,rgba(4,31,59,0.88)_100%)] lg:block" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(4,31,59,0.72)_0%,rgba(4,31,59,0.4)_28%,rgba(4,31,59,0.55)_60%,rgba(4,31,59,0.92)_100%)]" aria-hidden="true" />
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Content */}
-      <div className="container-x hero-fill relative flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">
+      <div className="container-x hero-fill relative flex items-stretch lg:items-center pt-[68px] lg:pt-[82px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
@@ -271,7 +270,7 @@ export default function HeroSlider() {
       </button>
 
       {/* Dots / progress */}
-      <div className="absolute top-[calc(var(--hh)+var(--ih)-22px)] start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
+      <div className="absolute bottom-[92px] lg:bottom-6 start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
         {SLIDES.map((_, idx) => (
           <button
             key={idx}
