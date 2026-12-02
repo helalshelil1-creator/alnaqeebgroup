@@ -128,8 +128,8 @@ export default {
     placeholderNote: 'Contact details shown are placeholders pending verified company information.',
   },
   page: {
-    homeTitle: 'هلال شليل | Helal Shelil, Chairman & CEO, AL NAQEEB GROUP النقيب جروب',
-    homeDesc: 'AL NAQEEB GROUP (مجموعة النقيب) is a contracting company in 6th of October City, Egypt. Electrical works, mechanical works, HVAC systems, fire fighting & fire alarm, control panels, ELV & smart systems, and maintenance & testing — delivered by an integrated, highly experienced engineering team. Chairman: Eng. Helal Shelil.',
+    homeTitle: 'النقيب جروب | AL NAQEEB GROUP | هلال شليل',
+    homeDesc: 'النقيب جروب شركة مقاولات هندسية ورئيس مجلس إدارتها المهندس هلال شليل (مهندس مصري مقيم بالقاهرة). Electrical, mechanical, HVAC, fire fighting, control panels, ELV and maintenance in 6th of October City, Egypt.',
     aboutEyebrow: 'Who We Are',
     aboutTitle: 'About AL NAQEEB GROUP',
     aboutDesc: 'About AL NAQEEB GROUP — a contracting company in 6th of October City, Egypt. Our story, our leadership under Eng. Helal Shelil, and our integrated delivery model.',
