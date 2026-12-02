@@ -129,7 +129,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full [mask-image:linear-gradient(to_bottom,#000_86%,transparent)] [-webkit-mask-image:linear-gradient(to_bottom,#000_86%,transparent)] lg:[mask-image:none] lg:[-webkit-mask-image:none]"
+          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -167,12 +167,20 @@ export default function HeroSlider() {
       <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.72)_0%,rgba(4,31,59,0.38)_28%,rgba(4,31,59,0.5)_62%,rgba(4,31,59,0.88)_100%)] lg:block" aria-hidden="true" />
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
+      {/* Phones: logo on top (above the photo) */}
+      <div className="absolute inset-x-0 top-[62px] z-[6] flex h-[var(--lh)] items-center justify-center lg:hidden" aria-hidden="true">
+        <span className="logo-pulse relative block h-[calc(var(--lh)-14px)] w-[calc((var(--lh)-14px)*1.5)]" style={{ ['--logo' as string]: `url(/img/logo-hero.webp)` }}>
+          <img src="/img/logo-hero.webp" alt="" width={612} height={407} className="h-full w-full object-contain" />
+          <span className="logo-shine absolute inset-0" />
+        </span>
+      </div>
+
       {/* Content */}
       <div className="container-x hero-fill relative flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
-          <div className="flex flex-1 items-center justify-center lg:mb-4 lg:block lg:flex-none" aria-hidden="true">
+          <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
             <span
               className="logo-pulse relative mx-auto block h-[52px] w-[78px] [@media(min-height:740px)]:h-[clamp(88px,15svh,140px)] [@media(min-width:1024px)]:!h-[64px] [@media(min-height:740px)]:w-[calc(clamp(88px,15svh,140px)*1.5)] [@media(min-width:1024px)]:!w-[96px]"
               style={{ ['--logo' as string]: `url(/img/logo-hero.webp)` }}
