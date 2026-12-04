@@ -163,6 +163,8 @@ export default function Footer() {
             {[
               { href: 'https://hiilal.vercel.app', label: 'هلال شليل | Hiilal' },
               { href: siteOrigin, label: 'النقيب جروب | Al Naqeeb Group' },
+              { href: 'https://application-helal.vercel.app/', label: 'تطبيق هلال | Hilal Application' },
+              { href: 'https://control-circuit-sim.vercel.app/', label: 'محاكي دوائر الكنترول | Control Circuit Simulator' },
               { href: 'https://nafezly.com/u/helalshelil', label: 'هلال شليل | Nafezly' },
             ].map((l) => (
               <li key={l.href}>
