@@ -129,7 +129,7 @@ export default {
   },
   page: {
     homeTitle: 'النقيب جروب | AL NAQEEB GROUP | هلال شليل',
-    homeDesc: 'النقيب جروب شركة مقاولات هندسية ورئيس مجلس إدارتها المهندس هلال شليل (مهندس مصري مقيم بالقاهرة). Electrical, mechanical, HVAC, fire fighting, control panels, ELV and maintenance in 6th of October City, Egypt.',
+    homeDesc: 'النقيب جروب شركة مقاولات هندسية ورئيس مجلس إدارتها المهندس هلال شليل . Electrical, mechanical, HVAC, fire fighting, control panels, ELV and maintenance in 6th of October City, Egypt.',
     aboutEyebrow: 'Who We Are',
     aboutTitle: 'About AL NAQEEB GROUP',
     aboutDesc: 'About AL NAQEEB GROUP — a contracting company in 6th of October City, Egypt. Our story, our leadership under Eng. Helal Shelil, and our integrated delivery model.',
